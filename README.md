@@ -8,9 +8,12 @@
 <details>
 <summary>my f/o (husband) !</summary>
   
-  ![image](https://github.com/user-attachments/assets/5ac184b7-0371-4e08-9ead-fbaf6261be4b)
+  ![image](https://github.com/user-attachments/assets/deebd9cb-d361-403b-9f35-4df0a9ad634a)
   
-✦hi IM PAWN ;-;;; , and this is my husband guys say hi!! actually , meet Archangel Gabriel from Mandela Catalogue. (not the bible one, alot of people mistaken it was THE actual Gabriel.) and I'm voidsharing ok. I block: doubles , #1 fans (?) it depends on the person sometimes, and we've been together for 3 years now! everyone: we DON'T CARE ;-;; . and I ship my yumesona with Gabriel! Technically like a selfshipping (?) but not that similar. I'll add more ok
+✦hi IM PAWN ;-;;; , and this is my husband guys say hi!! actually , meet Archangel Gabriel from Mandela Catalogue. (not the bible one, alot of people mistaken it was THE actual Gabriel.) and I'm voidsharing ok. I block: doubles , #1 fans (?) it depends on the person sometimes, and we've been together for 3 years now! everyone: we DON'T CARE ;-;; . and I ship my yumesona with Gabriel! Technically like a selfshipping (?) but not that similar! 
+
+• me and my husband has alot of arts together! (THAT I MADE MYSELF LOL)
+
 
 ![image](https://github.com/user-attachments/assets/ac3dddc3-f52d-447e-8c25-fa1a90dd6e14)
 

@@ -14,16 +14,11 @@
 
 • me and my husband has alot of arts together! (THAT I MADE MYSELF LOL)
 
+![image](https://github.com/user-attachments/assets/7d4b64a8-05d3-4d7d-b5e5-dd37b6d13b0e)
+![image](https://github.com/user-attachments/assets/ae962faf-bd64-4744-82a8-0c806b908c6b)
+![image](https://github.com/user-attachments/assets/ca1c5d28-25cf-43c8-b8a0-ba521ca239b2)
+![image](https://github.com/user-attachments/assets/f11beee7-c198-45f8-ad1e-3bbcab275dfb)
 
-![image](https://github.com/user-attachments/assets/ac3dddc3-f52d-447e-8c25-fa1a90dd6e14)
-
-
-![gif](https://github.com/user-attachments/assets/85adcb8c-6221-47c9-8acf-7545aef1d600)
-![image](https://github.com/user-attachments/assets/df7fbfc3-7938-4b1f-8dd6-4588f3e14efc)
-![image](https://github.com/user-attachments/assets/3db32cbc-0f3a-4166-9ea2-8cad66e573ef)
-
-![image](https://github.com/user-attachments/assets/8d1a5195-5d32-4c03-b3e1-f8148701a5a9)
-![image](https://github.com/user-attachments/assets/2914c5a3-b97f-47a3-8fdb-78740aa35cc7)
 </details>
 
 

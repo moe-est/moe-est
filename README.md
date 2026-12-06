@@ -32,7 +32,8 @@
   
 <details>
 <summary>pt awards/self-nominees !</summary>
-
+  
+![image](https://github.com/user-attachments/assets/7dacd449-2e7c-47de-84e0-89bd9b5a2744)
 ![Image](https://github.com/user-attachments/assets/73455bfd-da0b-4139-94f1-8483c84d5f0a)
 ![image](https://github.com/user-attachments/assets/7fdc8744-8301-4c58-9624-c7456e7ba3d4)
 ![Image](https://github.com/user-attachments/assets/27e7fba3-7d3d-4cb3-ae1b-0dd3d9e57994)

@@ -44,7 +44,7 @@
 
 ![image](https://github.com/user-attachments/assets/f73e6020-a638-4ea0-9903-9536ace82af8)
 
-![gif](https://github.com/user-attachments/assets/c1806198-eb54-4fbd-b03b-517ca7ab1837)
+![gif](https://github.com/user-attachments/assets/bb915eba-2347-4d2e-8dc6-7aea84f363f9)
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Georgia&size=25&duration=4000&pause=1000&color=B8B8A0&center=true&vCenter=true&width=850&lines=Oh+pink+5ive+pink+5ive+nasan+ka+na%3F;Ang+dali+mo+namang+pumalya;Hindi+ko+kayang+labanan+ang+kontrabida..;kapag+wala+ka.;Araw-araw+kang+iniisip..;Mula+pag+gising+hanggang+sa+pag-idlip..;Di+ba+sinabi+mong+ako%27y+hihintayin%3F;Mali+pala+mga+superhero%27y+sinungaling+dinnn%21)](https://git.io/typing-svg)
 

@@ -55,20 +55,3 @@
 
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Georgia&size=25&duration=4000&pause=1000&color=B8B8A0&center=true&vCenter=true&width=850&lines=Oh+pink+5ive+pink+5ive+nasan+ka+na%3F;Ang+dali+mo+namang+pumalya;Hindi+ko+kayang+labanan+ang+kontrabida..;kapag+wala+ka.;Araw-araw+kang+iniisip..;Mula+pag+gising+hanggang+sa+pag-idlip..;Di+ba+sinabi+mong+ako%27y+hihintayin%3F;Mali+pala+mga+superhero%27y+sinungaling+dinnn%21)](https://git.io/typing-svg)
-
-<div align="center">
-<table><tr><td>
-
-𝒫awn / 𝒢ourdy / 𝒮oul # any pronouns 
-
-
-
-    ᛝ cudcomf at all times ( c+h hvy enc ) 
-     • dw fandom iwc / unf    
-     ᛝ mostly offtab / afk / waiting 4 oomfs
-
-
-
-</div>
-
-</td></tr></table>

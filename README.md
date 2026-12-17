@@ -53,37 +53,8 @@
 </p>
 
 <p align="center">
-  <span style="color:#F1E8D5; font-family:Arial;">
-    ⁺　pawn　‿　Gourdy
-  </span>
-  <br><br>
-  <span style="color:#D8CBB1; font-family:Arial;">
-    𓈒　they 𑄝 them /uf　♡
-  </span>
-  <br><br>
-  <span style="color:#B3A184; font-family:Arial;">
-    non-verbal often ‿ int w/caution. 🪽
-  </span>
-</p>
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+⠀⠀![image](https://github.com/user-attachments/assets/eb790696-f296-4bbc-b8c8-a6aec1d83128)
 
 
 

@@ -4,6 +4,11 @@
 
 
 
+![image](https://github.com/user-attachments/assets/1716f6da-ef5c-4478-8d8c-a14c129ab074)
+
+<p align="center">
+<a href="https://hits.sh/github.com/pantera-00/hits/"><img alt="Hits" src="https://hits.sh/github.com/pantera-00/hits.svg?label=gears&color=B8B8A0&labelColor=887676"/></a>
+</p>
 
 <div align="center">
 
@@ -46,11 +51,10 @@
 
 </details>
 
-![image](https://github.com/user-attachments/assets/1716f6da-ef5c-4478-8d8c-a14c129ab074)
 
-<p align="center">
-<a href="https://hits.sh/github.com/pantera-00/hits/"><img alt="Hits" src="https://hits.sh/github.com/pantera-00/hits.svg?label=gears&color=B8B8A0&labelColor=887676"/></a>
-</p>
+
+
+
 
 <p align="center">
 

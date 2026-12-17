@@ -61,3 +61,10 @@
 
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Georgia&size=25&duration=4000&pause=1000&color=B8B8A0&center=true&vCenter=true&width=850&lines=Oh+pink+5ive+pink+5ive+nasan+ka+na%3F;Ang+dali+mo+namang+pumalya;Hindi+ko+kayang+labanan+ang+kontrabida..;kapag+wala+ka.;Araw-araw+kang+iniisip..;Mula+pag+gising+hanggang+sa+pag-idlip..;Di+ba+sinabi+mong+ako%27y+hihintayin%3F;Mali+pala+mga+superhero%27y+sinungaling+dinnn%21)](https://git.io/typing-svg)
+
+
+
+
+⠀⠀⠀⠀![image](https://github.com/user-attachments/assets/a0e71afb-84f3-4c5e-992f-cc0d12ec47d8)
+
+<div align="center">

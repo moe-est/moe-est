@@ -26,14 +26,6 @@
 
 
 
-<p align="center">
-<a href="https://hits.sh/github.com/pantera-00/hits/"><img alt="Hits" src="https://hits.sh/github.com/pantera-00/hits.svg?label=gears&color=B8B8A0&labelColor=887676"/></a>
-</p>
-
-
-
-
-
 
   
 <details>
@@ -56,9 +48,9 @@
 
 ![image](https://github.com/user-attachments/assets/07b5b9f4-bf04-449f-a759-f3f65c7bb3c9)
 
-![gif](https://github.com/user-attachments/assets/bb915eba-2347-4d2e-8dc6-7aea84f363f9)
-![gif](https://github.com/user-attachments/assets/8b9b1b31-5e43-4f0c-9ef1-ac9d4eff26c3)
-
+<p align="center">
+<a href="https://hits.sh/github.com/pantera-00/hits/"><img alt="Hits" src="https://hits.sh/github.com/pantera-00/hits.svg?label=gears&color=B8B8A0&labelColor=887676"/></a>
+</p>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Georgia&size=25&duration=4000&pause=1000&color=B8B8A0&center=true&vCenter=true&width=850&lines=Oh+pink+5ive+pink+5ive+nasan+ka+na%3F;Ang+dali+mo+namang+pumalya;Hindi+ko+kayang+labanan+ang+kontrabida..;kapag+wala+ka.;Araw-araw+kang+iniisip..;Mula+pag+gising+hanggang+sa+pag-idlip..;Di+ba+sinabi+mong+ako%27y+hihintayin%3F;Mali+pala+mga+superhero%27y+sinungaling+dinnn%21)](https://git.io/typing-svg)
 

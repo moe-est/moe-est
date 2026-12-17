@@ -36,6 +36,7 @@
 <details>
 <summary>pt awards/self-nominees !</summary>
 
+![image](https://github.com/user-attachments/assets/f474cade-39ac-4689-94af-17c617320ed0)
 ![image](https://github.com/user-attachments/assets/f35a93e7-bafc-4fdb-abd5-df8d1b28a2cb)
 ![image](https://github.com/user-attachments/assets/63cb2ed0-793e-4334-b79d-5c148e4273a8)
 ![image](https://github.com/user-attachments/assets/aac8530b-8193-4b7d-958c-b2daf6cc11ae)
@@ -43,7 +44,7 @@
 ![Image](https://github.com/user-attachments/assets/73455bfd-da0b-4139-94f1-8483c84d5f0a)
 ![Image](https://github.com/user-attachments/assets/27e7fba3-7d3d-4cb3-ae1b-0dd3d9e57994)
 ![image](https://github.com/user-attachments/assets/96669ad8-78aa-49e6-bcd8-a1f1a9197f18)
-![image](https://github.com/user-attachments/assets/c4cc8242-8ee3-403b-9b51-53cb4c0b6a8c)
+⠀⠀⠀⠀⠀![image](https://github.com/user-attachments/assets/c4cc8242-8ee3-403b-9b51-53cb4c0b6a8c)
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀YUME-BASED AWARDS (⁠ ⁠ꈍ⁠ᴗ⁠ꈍ⁠)
 ![image](https://github.com/user-attachments/assets/54ce7e70-2063-4471-8d1c-5ee638e250a0)
 ![image](https://github.com/user-attachments/assets/7fdc8744-8301-4c58-9624-c7456e7ba3d4)
